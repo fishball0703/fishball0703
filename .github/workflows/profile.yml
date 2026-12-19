@@ -21,7 +21,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2
         with:
           card: stats
-          options: "username=Lambenthan&custom_title=fishball%27s%20GitHub%20Stats&show_icons=true&hide_rank=true&include_all_commits=true&theme=buefy&hide_border=true&disable_animations=true"
+          options: "username=fishball0703&custom_title=fishball%27s%20GitHub%20Stats&show_icons=true&hide_rank=true&include_all_commits=true&theme=buefy&hide_border=true&disable_animations=true"
           path: cards/stats.svg
           core_version: '2.3.1'
           fail_on_error: true
@@ -30,7 +30,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: top-langs
-          options: "username=Lambenthan&layout=compact&langs_count=6&theme=buefy&hide_border=true&disable_animations=true"
+          options: "username=fishball0703&layout=compact&langs_count=6&theme=buefy&hide_border=true&disable_animations=true"
           path: cards/languages.svg
           core_version: '2.3.1'
           fail_on_error: true
@@ -39,7 +39,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: pin
-          options: "username=Lambenthan&repo=empiricalwiki&theme=buefy&disable_animations=true"
+          options: "username=fishball0703&repo=empiricalwiki&theme=buefy&disable_animations=true"
           path: cards/empiricalwiki.svg
           core_version: '2.3.1'
           fail_on_error: true
@@ -48,7 +48,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe
         with:
           card: pin
-          options: "username=Lambenthan&repo=academic-agents&theme=buefy&disable_animations=true"
+          options: "username=fishball0703&repo=academic-agents&theme=buefy&disable_animations=true"
           path: cards/academic-agents.svg
           core_version: '2.3.1'
           fail_on_error: true
